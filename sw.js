@@ -1,6 +1,6 @@
 /* Service worker: caches the whole app so it works with no connection.
    Bump VERSION whenever any file changes so phones pick up the update. */
-const VERSION = 'mm-1.0.0';
+const VERSION = 'mm-1.0.1';
 const ASSETS = [
   './', './index.html', './css/style.css', './js/problems.js', './js/tips.js', './js/app.js',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png',
