@@ -29,6 +29,3 @@ node test/realism.test.js
 ## Updating
 
 After changing any file, bump `VERSION` in `sw.js` (and `APP_VERSION` in `index.html`) so installed phones pick up the new version.
-
-
-The workout tracker that briefly lived in `/workout` moved to its own repository; `/workout` now only points there and retires its old service worker.
