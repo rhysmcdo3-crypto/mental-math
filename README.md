@@ -30,8 +30,5 @@ node test/realism.test.js
 
 After changing any file, bump `VERSION` in `sw.js` (and `APP_VERSION` in `index.html`) so installed phones pick up the new version.
 
-## Workout tracker (`/workout`)
 
-A separate installable app for the five-day hypertrophy plan (v1.3), served at `/mental-math/workout/`. It logs warm-up and working sets (load, reps, RIR; per-hand dumbbell loads, pull-up assistance, per-leg reps and loads for unilateral moves), back/leg symptoms during training and over the next 24 hours, and keeps session history with per-exercise charts and double-progression hints. Data stays in the phone's browser storage; export a JSON backup or a CSV in Settings.
-
-The plan lives in `workout/js/plan.js`. After changing any file in `workout/`, bump `VERSION` in `workout/sw.js` and `APP_VERSION` in `workout/index.html`. Each service worker only clears its own caches (`mm-` and `wt-` prefixes).
+The workout tracker that briefly lived in `/workout` moved to its own repository; `/workout` now only points there and retires its old service worker.
