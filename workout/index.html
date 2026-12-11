@@ -2,20 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#16233a">
-  <meta name="description" content="Workout tracker for a five-day hypertrophy plan. Works offline; data stays on the phone.">
-  <title>Workout</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.png">
-  <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workout app has moved</title>
+  <meta name="robots" content="noindex">
+  <style>body{font:16px/1.5 system-ui,sans-serif;max-width:480px;margin:40px auto;padding:0 16px}a{color:#e8590c;font-weight:700}</style>
 </head>
 <body>
-  <main id="app"></main>
-  <noscript>This app needs JavaScript turned on.</noscript>
-  <script>window.APP_VERSION = '1.0.0';</script>
-  <script src="js/plan.js"></script>
-  <script src="js/app.js"></script>
+  <h1>The workout app has moved</h1>
+  <p>It now has its own address, so it installs as a separate app from Mental Math:</p>
+  <p><a href="https://rhysmcdo3-crypto.github.io/workout/">rhysmcdo3-crypto.github.io/workout</a></p>
+  <p>Your logged workouts come with it automatically.</p>
+  <script>
+    // Remove the old workout service worker and its cache from this path.
+    if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => { if (r.scope.endsWith('/mental-math/workout/')) r.unregister(); }));
+    if (window.caches) caches.keys().then((ks) => ks.filter((k) => k.startsWith('wt-')).forEach((k) => caches.delete(k)));
+  </script>
 </body>
 </html>
